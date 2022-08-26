@@ -3,4 +3,4 @@ Welcome to the stack-underflow wiki!
 # Stack-Underflow Design Documents
 ---
 [Stack Underflow live]()
-* [MVP List]
+* [MVP List](https://github.com/loFiWaterCat/stack-underflow/wiki/MVP-List)
