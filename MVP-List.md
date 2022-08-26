@@ -7,17 +7,18 @@ Stack Underflow is a q&a forum where users can post focused questions and receiv
 ## 2. New account creation, login, and guest/demo login (2 days)
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
-Users can't use certain features without logging in (posting and answering questions, voting, comments)
+Users can't use certain features without logging in (posting questions, comments, voting)
 
-## 3. Questions and Answers (2 days)
-Logged in users can post and answer questions
+## 3. Questions and Comments (2 days)
+Logged in users can post questions
 Users can view a list of questions
 Logged in users can edit existing questions
+Users can post comments to answer a question
 
 ## 4. Votes and comments (2 days)
-Logged in users can vote on questions and answers
-The vote count is displayed for each question and answer
-Users can comment on questions and answers
+Logged in users can vote on questions and comments
+The vote count is displayed for each question and comment
+Users can comment on questions and other comments
 
 ## 5. Dashboard and Profile (1 day)
 Users have a public dashboard of their questions, answers, and comments
