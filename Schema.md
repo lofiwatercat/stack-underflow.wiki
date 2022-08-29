@@ -34,20 +34,20 @@
 * has_many votes
 
 ## `comments`
-| column name | datatype | details                          |
-|-------------|----------|----------------------------------|
-| id          | integer  | not null, primary key            |
-| body        | string   | not null                         |
-| author_id   | integer  | not null, indexed, foreign_key   |
-| question_id   | integer  | not null, indexed, foreign_key |
-| comment_id   | integer  | not null, indexed, foreign_key  |
-| created_at  | date     | not null                         |
-| updated_at  | date     | not null                         |
+| column name         | datatype | details                                 |
+|---------------------|----------|-----------------------------------------|
+| id                  | integer  | not null, primary key                   |
+| body                | string   | not null                                |
+| author_id           | integer  | not null, indexed, foreign_key          |
+| question_id         | integer  | not null, indexed, foreign_key          |
+| parent_comment_id   | integer  | not null, indexed, foreign_key          |
+| created_at          | date     | not null                                |
+| updated_at          | date     | not null                                |
 
 * index on id, unique true
 * belongs_to author
-* belongs_to questions
-* belongs_to comments
+* belongs_to question
+* belongs_to parent_comment
 * has_many votes
 
 ## `votes`
