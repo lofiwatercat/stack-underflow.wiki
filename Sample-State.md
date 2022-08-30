@@ -1,6 +1,6 @@
 # State
 ---
-
+```javascript
 {
   entities: {
     users: {
@@ -64,3 +64,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
