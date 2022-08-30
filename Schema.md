@@ -3,7 +3,7 @@
 ## `users`
 | column name     | datatype | details                   |
 |-----------------|----------|---------------------------|
-| id              | integer  | not null, primary key     |
+| id              | bigint   | not null, primary key     |
 | username        | string   | not null, indexed, unique |
 | email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
@@ -21,10 +21,10 @@
 ## `questions`
 | column name | datatype | details                   |
 |-------------|----------|---------------------------|
-| id          | integer  | not null, primary key     |
+| id          | bigint   | not null, primary key     |
 | title       | string   | not null                  |
 | body        | string   | not null                  |
-| author_id   | integer  | not null, foreign_key     |
+| author_id   | bigint   | not null, foreign_key     |
 | created_at  | date     | not null                  |
 | updated_at  | date     | not null                  |
 
@@ -36,11 +36,11 @@
 ## `comments`
 | column name         | datatype | details                                 |
 |---------------------|----------|-----------------------------------------|
-| id                  | integer  | not null, primary key                   |
+| id                  | bigint   | not null, primary key                   |
 | body                | string   | not null                                |
-| author_id           | integer  | not null, indexed, foreign_key          |
-| question_id         | integer  | not null, indexed, foreign_key          |
-| parent_comment_id   | integer  | not null, indexed, foreign_key          |
+| author_id           | bigint   | not null, indexed, foreign_key          |
+| question_id         | bigint   | not null, indexed, foreign_key          |
+| parent_comment_id   | bigint   | not null, indexed, foreign_key          |
 | created_at          | date     | not null                                |
 | updated_at          | date     | not null                                |
 
@@ -53,7 +53,7 @@
 ## `votes`
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
-| id          | integer  | not null, primary key          |
+| id          | bigint  | not null, primary key          |
 | parent_id   | string   | not null, indexed, foreign_key |
 | user_id     | integer  | not null, indexed, foreign_key |
 | created_at  | date     | not null                       |
