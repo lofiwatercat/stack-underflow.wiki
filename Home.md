@@ -6,4 +6,4 @@ Welcome to the stack-underflow wiki!
 * [MVP List](https://github.com/loFiWaterCat/stack-underflow/wiki/MVP-List)
 * [Schema](https://github.com/loFiWaterCat/stack-underflow/wiki/Schema)
 * [Backend Routes](https://github.com/loFiWaterCat/stack-underflow/wiki/Backend-Routes)
-* [Frontend Routes]
+* [Frontend Routes](https://github.com/loFiWaterCat/stack-underflow/wiki/Frontend-Routes)
