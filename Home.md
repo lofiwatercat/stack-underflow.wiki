@@ -5,3 +5,5 @@ Welcome to the stack-underflow wiki!
 [Stack Underflow live]()
 * [MVP List](https://github.com/loFiWaterCat/stack-underflow/wiki/MVP-List)
 * [Schema](https://github.com/loFiWaterCat/stack-underflow/wiki/Schema)
+* [Backend Routes](https://github.com/loFiWaterCat/stack-underflow/wiki/Backend-Routes)
+* [Frontend Routes]
