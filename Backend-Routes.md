@@ -20,4 +20,19 @@
 * `DELETE /api/questions/:id` - delete the question
 
 ### `answers`
-* `get /api/`
+* `GET /api/answers` - returns the answers
+* `GET /api/answers/:id` - returns the specified answer
+* `POST /api/answers` - creates the answer
+* `PATCH /api/answers/:id` - edit the answer
+* `DELETE /api/answers/:id` - delete the answer
+
+### `comments`
+* `GET /api/comments` - returns the comments
+* `GET /api/comments/:id` - returns the specified comment
+* `POST /api/comments` - creates the comment
+* `PATCH /api/comments/:id` - edit the comment
+* `DELETE /api/comments/:id` - delete the comment
+
+### `votes`
+* `POST /api/votes` - creates the vote (upvote)
+* `DELETE /api/votes` - delete the vote (downvote)
