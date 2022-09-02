@@ -28,31 +28,31 @@
         author_id: 2
       }
     },
-    comments: {
+    answers: {
         17: {
           id: 17,
-          body: "Best programming language is Rust obviously",
           author_id: 1,
           question_id: 25,
-          parent_comment_id: null
+          body: "Best programming language is Rust obviously",
         },
-        19: {
-          id: 19,
-          body: "He doesn't know what he is talking about, there isn't a best language because they are made for different applications."
-          author_id: 2,
-          question_id: 25,
-          parent_comment-id: 17
+    comments: {
+       32: {
+         id: 32,
+         author_id: 2,
+         question_id: null,
+         answer_id: 17,
+         parent_comment_id: null,
+         body: "He doesn't know what he is talking about, there isn't a best language because they are made for different applications."
+        },
+    },
     votes: {
         1: {
            id: 1, 
            userId: 2,
-           post_id: 1
+           question_id: null,
+           answer_id: 17,
+           comment_id: null,
         },
-        2: {
-           id: 2,
-           userId: 2,
-           comment_id: 19
-    }
   },
   ui: {
     loading: true/false,
