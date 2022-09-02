@@ -18,13 +18,13 @@
       11: {
         id: 11,
         title: "How to get my head out of a tuba",
-        body: "I'm stuck in a tuba. What is the best way to extricate myself from this situation?"
+        body: "I'm stuck in a tuba. What is the best way to extricate myself from this situation?",
         author_id: 1
       },
       25: {
         id: 25,
         title: "Best programming language???"
-        body: " Whats best programming language??? I want best thx "
+        body: " Whats best programming language??? I want best thx ",
         author_id: 2
       }
     },
@@ -52,6 +52,15 @@
            question_id: null,
            answer_id: 17,
            comment_id: null,
+           value: true,
+        },
+        5: {
+           id: 5, 
+           userId: 2,
+           question_id: 25,
+           answer_id: null,
+           comment_id: null,
+           value: false,
         },
   },
   ui: {
