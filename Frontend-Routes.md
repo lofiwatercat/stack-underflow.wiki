@@ -1,24 +1,17 @@
 # Frontend Routes
 ---
 * `/`
-  - `QuestionsIndex`
+  - `QuestionsIndex` (when users are logged in)
 * `/login`
-  - `SessionForm`
+  - `SessionForm` (when users are logged out)
 * `/signup`
-  - `SessionForm`
+  - `SessionForm` (when users are logged out)
 * `/users/:userid`
-  - `Profile`
+  - `Profile` (when users are logged in)
 * `/questions/new`
   - `QuestionForm`
 * `/questions/:id`
   - `QuestionShow`
-* `/questions/:id/edit`
-  - `QuestionForm`
-* `/answers/new`
+      - `CommentForm` (conditionally render for both questions and answers
   - `AnswerForm`
-* `/answers/:id/edit`
-  - `AnswerForm`
-* `/comments/new`
-  - `CommentForm`
-* `/comments/:id/edit`
-  - `CommentForm`
+  - `QuestionForm` (to edit)
