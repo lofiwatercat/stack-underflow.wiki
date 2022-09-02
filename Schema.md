@@ -59,7 +59,6 @@
 | author_id           | bigint   | not null, indexed, foreign_key          |
 | question_id         | bigint   |           indexed, foreign_key                    |
 | answer_id           | bigint   |           indexed, foreign_key                    |
-| parent_comment _id  | bigint   |           indexed, foreign_key                    |
 |body                | string   | not null                                |
 | created_at          | date     | not null                                |
 | updated_at          | date     | not null                                |
@@ -68,7 +67,6 @@
 * belongs_to author
 * belongs_to question
 * belongs_to answer
-* belongs_to comment
 * has_many votes
 
 ## `votes`
