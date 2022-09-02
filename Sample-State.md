@@ -19,7 +19,7 @@
         id: 11,
         title: "How to get my head out of a tuba",
         body: "I'm stuck in a tuba. What is the best way to extricate myself from this situation?",
-        author_id: 1
+        author_id: 1,
       },
       25: {
         id: 25,
@@ -62,6 +62,19 @@
            comment_id: null,
            value: false,
         },
+     tags: {
+        1: {
+           id: 1,
+           name: "javascript"
+           },
+     },
+     question_tags: {
+        1: {
+           id: 1,
+           question_id: 1,
+           tag_id: 1,
+        },
+     },
   },
   ui: {
     loading: true/false,
