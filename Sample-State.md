@@ -42,7 +42,6 @@
          author_id: 2,
          question_id: null,
          answer_id: 17,
-         parent_comment_id: null,
          body: "He doesn't know what he is talking about, there isn't a best language because they are made for different applications."
         },
     },
