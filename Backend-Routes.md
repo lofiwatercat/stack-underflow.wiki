@@ -34,3 +34,9 @@
 ### `votes`
 * `POST /api/votes` - creates the vote (upvote)
 * `DELETE /api/votes` - delete the vote (downvote)
+
+### `tags`
+* `GET /api/tags` - 
+
+### `question_tags`
+* `POST /api/question_tags` - creates question tags, linking the two together. Use with POST or PATCH questions
