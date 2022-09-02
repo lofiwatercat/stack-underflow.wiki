@@ -36,7 +36,7 @@
 * `DELETE /api/votes` - delete the vote (downvote)
 
 ### `tags`
-* `GET /api/tags` - 
+* `GET /api/tags` - gets the tags of the questions the user has participated in
 
 ### `question_tags`
 * `POST /api/question_tags` - creates question tags, linking the two together. Use with POST or PATCH questions
