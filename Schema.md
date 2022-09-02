@@ -79,6 +79,7 @@
 | question_id | bigint   |           indexed, foreign_key |
 | answer_id   | bigint   |           indexed, foreign_key |
 | comment_id  | bigint   |           indexed, foreign_key |
+| value       | bool     |                                |
 | created_at  | date     | not null                       |
 | updated_at  | date     | not null                       |
 
