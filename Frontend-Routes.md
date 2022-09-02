@@ -10,6 +10,7 @@
   - `Profile` (when users are logged in)
 * `/questions/new`
   - `QuestionForm`
+  - `TagForm`
 * `/questions/:id`
   - `QuestionShow`
       - `CommentForm` (conditionally render for both questions and answers
