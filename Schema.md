@@ -42,8 +42,8 @@
 | column name | datatype | details                        |
 |------------:|----------|--------------------------------|
 | id          | bigint   | not null, primary key            |
-| question_id | bigint   | not null, indexed, foreign_key   |
 | author_id     | bigint   | not null, indexed, foreign_key |
+| question_id | bigint   | not null, indexed, foreign_key   |
 | body        | string   | not null                       |
 | created_at  | date     | not null                       |
 | updated_at  | date     | not null                       |
