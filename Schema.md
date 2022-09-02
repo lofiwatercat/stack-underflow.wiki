@@ -15,6 +15,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 * has_many questions
+* has_many answers
 * has_many comments
 * has_many votes
 
@@ -30,8 +31,11 @@
 
 * index on id, unique: true
 * belongs_to author
+* has_many answers
 * has_many comments
 * has_many votes
+* has_many tags
+* has_many question_tags
 
 ## `answers`
 
@@ -44,33 +48,69 @@
 | created_at  | date     | not null                       |
 | updated_at  | date     | not null                       |
 
+* index on id, unique: true
+* belongs_to author
+* has_many votes
+
 ## `comments`
 | column name         | datatype | details                                 |
 |---------------------|----------|-----------------------------------------|
 | id                  | bigint   | not null, primary key                   |
 | body                | string   | not null                                |
 | author_id           | bigint   | not null, indexed, foreign_key          |
-| parent_comment_id   | bigint   | not null, indexed, foreign_key          |
+| question_id         | bigint   |           indexed, foreign_key                    |
+| answer_id           | bigint   |           indexed, foreign_key                    |
+| parent_comment _id  | bigint   |           indexed, foreign_key                    |
 | created_at          | date     | not null                                |
 | updated_at          | date     | not null                                |
 
 * index on id, unique true
 * belongs_to author
 * belongs_to question
-* belongs_to parent_comment
+* belongs_to answer
+* belongs_to comment
 * has_many votes
 
 ## `votes`
 | column name | datatype | details                        |
 |-------------|----------|--------------------------------|
-| id          | bigint  | not null, primary key          |
-| parent_id   | string   | not null, indexed, foreign_key |
+| id          | bigint   | not null, primary key          |
 | user_id     | integer  | not null, indexed, foreign_key |
+| question_id | bigint   |           indexed, foreign_key |
+| answer_id   | bigint   |           indexed, foreign_key |
+| comment_id  | bigint   |           indexed, foreign_key |
 | created_at  | date     | not null                       |
 | updated_at  | date     | not null                       |
 
-* index on id, unique true
-* index on parent_id, unique true
-* belongs_to question
+* index on id, unique: true
 * belongs_to user
+* belongs_to question
+* belongs_to answer
 * belongs_to comment
+
+## `tags`
+| column name | datatype | details                        |
+|------------:|----------|--------------------------------|
+| id          | bigint   | not null, primary key          |
+| name        | bigint   | not null, indexed, foreign_key |
+| created_at  | date     | not null                       |
+| updated_at  | date     | not null                       |
+
+* index on id, unique: true
+* has_many questions
+* has_many question_tags
+
+## `question_tags`
+| column name | datatype | details                        |
+|------------:|----------|--------------------------------|
+| id          | bigint   | not null, primary key          |
+| question_id | bigint   | not null, indexed, foreign_key |
+| tag_id      | bigint   | not null, indexed, foreign_key |
+| created_at  | date     | not null                       |
+| updated_at  | date     | not null                       |
+
+* index on id, unique: true
+* belongs_to question
+* belongs_to tag
+
+
