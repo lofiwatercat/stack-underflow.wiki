@@ -35,6 +35,7 @@
           question_id: 25,
           body: "Best programming language is Rust obviously",
         },
+    },
     comments: {
        32: {
          id: 32,
@@ -66,6 +67,7 @@
   ui: {
     loading: true/false,
     modal: true/false
+  },
   },
   errors: {
     login: ["Incorrect username/password combination"],
