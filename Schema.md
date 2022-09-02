@@ -56,11 +56,11 @@
 | column name         | datatype | details                                 |
 |---------------------|----------|-----------------------------------------|
 | id                  | bigint   | not null, primary key                   |
-| body                | string   | not null                                |
 | author_id           | bigint   | not null, indexed, foreign_key          |
 | question_id         | bigint   |           indexed, foreign_key                    |
 | answer_id           | bigint   |           indexed, foreign_key                    |
 | parent_comment _id  | bigint   |           indexed, foreign_key                    |
+|body                | string   | not null                                |
 | created_at          | date     | not null                                |
 | updated_at          | date     | not null                                |
 
