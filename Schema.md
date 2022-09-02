@@ -88,6 +88,7 @@
 * belongs_to question
 * belongs_to answer
 * belongs_to comment
+* value - true is upvote, false is downvote
 
 ## `tags`
 | column name | datatype | details                        |
