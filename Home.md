@@ -7,3 +7,4 @@ Welcome to the stack-underflow wiki!
 * [Schema](https://github.com/loFiWaterCat/stack-underflow/wiki/Schema)
 * [Backend Routes](https://github.com/loFiWaterCat/stack-underflow/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/loFiWaterCat/stack-underflow/wiki/Frontend-Routes)
+* [Sample State](https://github.com/loFiWaterCat/stack-underflow/wiki/Sample-State)
