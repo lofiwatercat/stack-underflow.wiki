@@ -23,9 +23,9 @@
 | column name | datatype | details                   |
 |-------------|----------|---------------------------|
 | id          | bigint   | not null, primary key     |
+| author_id   | bigint   | not null, foreign_key     |
 | title       | string   | not null, unique, indexed |
 | body        | string   | not null                  |
-| author_id   | bigint   | not null, foreign_key     |
 | created_at  | date     | not null                  |
 | updated_at  | date     | not null                  |
 
