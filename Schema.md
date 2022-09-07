@@ -30,6 +30,7 @@
 | updated_at  | date     | not null                  |
 
 * index on id, unique: true
+* index on title, unique: true
 * belongs_to author
 * has_many answers
 * has_many comments
